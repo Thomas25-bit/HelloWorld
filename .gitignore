@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment files (NEVER commit secrets!)
+.env
+.env.local
+
+# Database files (local data)
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
